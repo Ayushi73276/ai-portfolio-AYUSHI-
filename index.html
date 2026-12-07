@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayushi | AI & Machine Learning Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Ayushi<span>.AI</span></div>
+    <ul class="nav-links">
+<li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+ <header class="hero" id="about">
+    <div class="hero-content">
+      <span class="badge">🚀 Machine Learning & NLP Developer</span>
+      <h1>Hi, I'm <span>Ayushi</span> — Building Practical AI Solutions</h1>
+      <p>
+  I design and deploy end-to-end Machine Learning, Natural Language Processing, and Computer Vision web applications using Python, Scikit-Learn, and Streamlit.
+      </p>
+      <div class="hero-buttons">
+            <a href="#projects" class="btn primary">Explore Projects</a>
+        <a href="https://github.com/Ayushi73276" target="_blank" class="btn secondary">GitHub Profile ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+ <h3>Programming & Data</h3>
+<p>Python, SQL, Pandas, NumPy, Matplotlib</p>
+      </div>
+      <div class="skill-card">
+ <h3>Machine Learning</h3>
+<p>Scikit-Learn, Random Forest, Regression, K-Means Clustering</p>
+      </div>
+      <div class="skill-card">
+         <h3>NLP & Text AI</h3>
+  <p>TF-IDF, Cosine Similarity, Text Classification, PDF Parsing</p>
+      </div>
+      <div class="skill-card">
+        <h3>Deployment & Tools</h3>
+<p>Streamlit, Git, GitHub, VS Code, HTML/CSS</p>
+  </div>
+ </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Featured <span>AI/ML Projects</span></h2>
+    
+    <!-- Filter Buttons -->
+    <div class="filter-bar">
+  <button class="filter-btn active" data-filter="all">All (6)</button>
+<button class="filter-btn" data-filter="nlp">NLP & Text</button>
+      <button class="filter-btn" data-filter="ml">Predictive ML</button>
+<button class="filter-btn" data-filter="cv">Computer Vision</button>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card" data-category="ml">
+<span class="tag">Predictive ML</span>
+        <h3>Customer Churn Prediction</h3>
+ <p>Predicts whether a telecom customer will stay or churn based on tenure, monthly charges, and contract details.</p>
+ <div class="tech-stack"><span>Python</span><span>Scikit-Learn</span><span>Streamlit</span></div>
+ <a href="https://github.com/Ayushi73276" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card" data-category="nlp">
+        <span class="tag">NLP</span>
+  <h3>AI Fake News Detector</h3>
+<p>Classifies news headlines and articles as Real or Fake in real time using TF-IDF and PassiveAggressiveClassifier.</p>
+<div class="tech-stack"><span>Python</span><span>NLP</span><span>TF-IDF</span></div>
+        <a href="https://github.com/Ayushi73276/ai-fake-news-detector" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+
+      <!-- Project 3 -->
+<div class="project-card" data-category="nlp">
+        <span class="tag">NLP & Document AI</span>
+<h3>AI Resume ATS Matcher</h3>
+        <p>Compares uploaded PDF resumes with job descriptions to calculate ATS match scores and highlight missing keywords.</p>
+ <div class="tech-stack"><span>Python</span><span>PyPDF</span><span>Cosine Similarity</span></div>
+        <a href="https://github.com/Ayushi73276/ai-resume-ats-matcher" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card" data-category="ml">
+        <span class="tag">Recommendation Engine</span>
+ <h3>AI Movie Recommendation System</h3>
+ <p>Content-based recommendation engine suggesting Top 5 similar movies with match scores based on genre, director, and plot.</p>
+<div class="tech-stack"><span>Python</span><span>Pandas</span><span>Scikit-Learn</span></div>
+        <a href="https://github.com/Ayushi73276/ai-movie-recommendation-system" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card" data-category="cv">
+        <span class="tag">Computer Vision</span>
+        <h3>AI Dominant Color Extractor</h3>
+ <p>Extracts top dominant colors, exact HEX codes, and area percentages from any uploaded image using K-Means Clustering.</p>
+  <div class="tech-stack"><span>Python</span><span>K-Means</span><span>Pillow</span></div>
+ <a href="https://github.com/Ayushi73276/ai-image-color-extractor" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card" data-category="ml">
+        <span class="tag">Regression ML</span>
+        <h3>AI House Price Predictor</h3>
+        <p>Estimates residential property market value and per-sq-ft rates using Random Forest Regression across location zones.</p>
+        <div class="tech-stack"><span>Python</span><span>Random Forest</span><span>Streamlit</span></div>
+        <a href="https://github.com/Ayushi73276/house-price-predictor" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+ <h2 class="section-title">Get In <span>Touch</span></h2>
+ <p class="contact-sub">Open to AI/ML internships, collaborations, and data science opportunities.</p>
+    <form class="contact-form" id="contactForm">
+ <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message..." required></textarea>
+ <button type="submit" class="btn primary">Send Message ✉️</button>
+ <p id="formStatus" class="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Ayushi | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
